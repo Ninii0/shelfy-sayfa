@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raf Ustası · Hesap silme</title>
+<meta name="description" content="Raf Ustası hesabını ve oyun kayıtlarını sildirme yolları.">
+<style>
+  :root { --bg: #f3f9f8; --card: #fff; --ink: #1e2a3a; --muted: #556274; --line: #e3ecef; --primary: #0d7c72; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 28px 16px 48px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+  h2 { font-size: 19px; margin: 0 0 8px; }
+  h3 { font-size: 16px; margin: 16px 0 4px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin-top: 16px; }
+  p { margin: 0 0 10px; }
+  p:last-child { margin-bottom: 0; }
+  ol, ul { margin: 0 0 10px; padding-left: 22px; }
+  a { color: var(--primary); overflow-wrap: anywhere; }
+  .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Raf Ustası · Hesap silme</h1>
+  <p>Raf Ustası oyununa Google ile giriş yaptıysan hesabını ve kayıtlarını aşağıdaki iki yoldan biriyle sildirebilirsin. Silme işlemi geri alınamaz.</p>
+
+  <section>
+    <h2>1. Uygulamanın içinden (hemen silinir)</h2>
+    <ol>
+      <li>Raf Ustası'nı aç.</li>
+      <li>Ana ekranda adına ya da sağ üstteki bulut düğmesine dokun.</li>
+      <li><strong>Hesabımı sil</strong>, ardından <strong>Evet, kalıcı olarak sil</strong> düğmesine dokun.</li>
+      <li>Onaylamak için Google hesabını bir kez daha seç.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>2. E-posta ile (uygulama yüklü değilse)</h2>
+    <p>Oyuna giriş yaptığın Google hesabının adresinden <a href="mailto:niniidestek@gmail.com?subject=Raf%20Ustas%C4%B1%20hesap%20silme">niniidestek@gmail.com</a> adresine <strong>"Raf Ustası hesap silme"</strong> konulu bir e-posta gönder.</p>
+    <p>Talebin en geç 30 gün içinde yerine getirilir ve sana e-posta ile bilgi verilir.</p>
+  </section>
+
+  <section>
+    <h2>Silinen veriler</h2>
+    <ul>
+      <li>Giriş bilgileri: ad, e-posta adresi, profil fotoğrafı bağlantısı ve hesap kimliği</li>
+      <li>Oyun ilerlemesi: açılan seviye, yıldızlar ve en iyi süreler</li>
+      <li>Oynanış geçmişi: seviye, sonuç, yıldız, süre ve tarih</li>
+    </ul>
+    <h3>Saklama süresi</h3>
+    <p>Silinen verilerin ayrıca bir kopyasını tutmayız. Verilerin Google Firebase'in canlı ve yedek sistemlerinden tamamen kaldırılması 180 güne kadar sürebilir. Firebase, güvenlik için kaydettiği IP adreslerini birkaç hafta saklar.</p>
+    <h3>Telefondaki kayıt</h3>
+    <p>Uygulamanın içinden silince telefondaki kayıt da temizlenir. E-posta ile sildirirsen telefondaki kayıt, uygulamayı kaldırınca silinir. Uygulamayı kaldırmak tek başına hesabını silmez.</p>
+    <p class="muted">Giriş yapmadan oynayanların adı ya da e-posta adresi alınmaz; ilerleme anonim bir kimlikle saklanır.</p>
+  </section>
+
+  <section lang="en">
+    <h2>Account deletion (English)</h2>
+    <p>If you signed in to the game <strong>Raf Ustası</strong> with Google, you can delete your account and its data in either of these ways. Deletion cannot be undone.</p>
+    <ul>
+      <li><strong>In the app (immediate):</strong> on the home screen tap your name or the cloud button, tap <em>Hesabımı sil</em> (Delete my account), then <em>Evet, kalıcı olarak sil</em> (Yes, delete permanently), and choose your Google account again.</li>
+      <li><strong>By email:</strong> from the Google account you signed in with, write to <a href="mailto:niniidestek@gmail.com?subject=Raf%20Ustas%C4%B1%20account%20deletion">niniidestek@gmail.com</a> with the subject "Raf Ustası account deletion". Requests are completed within 30 days.</li>
+    </ul>
+    <p><strong>Deleted:</strong> sign-in details (name, email address, profile photo link, account ID), game progress and play history.</p>
+    <p><strong>Retention:</strong> we keep no separate copy. Complete removal from Google Firebase live and backup systems can take up to 180 days; IP addresses logged by Firebase for security are kept for a few weeks. Uninstalling the app does not delete your account.</p>
+  </section>
+</main>
+</body>
+</html>
