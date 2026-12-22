@@ -24,7 +24,7 @@
 <body>
 <main>
   <h1>Shelfy: Goods Sort Puzzle · Gizlilik ve hesap silme</h1>
-  <p>Sıralamada nelerin göründüğü ve hesabını, kayıtlarını nasıl sildireceğin burada anlatılır. Silme işlemi geri alınamaz.</p>
+  <p>Sıralamada nelerin göründüğü, arkadaş davetinde nelerin saklandığı ve hesabını, kayıtlarını nasıl sildireceğin burada anlatılır. Silme işlemi geri alınamaz.</p>
 
   <section>
     <h2>Sıralama</h2>
@@ -39,12 +39,17 @@
   </section>
 
   <section>
+    <h2>Arkadaş daveti</h2>
+    <p>Oyunu bir arkadaşının davet bağlantısıyla Google Play'den kurarsan, Play bağlantıdaki davet kimliğini uygulamaya iletir. Buluta yalnızca senin ve davet edenin rastgele oyun kimliği (ad ya da e-posta değil) ile tarih yazılır. Bu kayıt, arkadaşına jeton vermek için kullanılır ve yalnızca ikinizin uygulaması okuyabilir.</p>
+  </section>
+
+  <section>
     <h2>Hesap silme 1. Uygulamanın içinden (hemen silinir)</h2>
     <ol>
       <li>Shelfy: Goods Sort Puzzle uygulamasını aç.</li>
-      <li>Ana ekranda sağ üstteki ayarlar (dişli) düğmesine, sonra <strong>Kayıtlar ve hesap</strong> düğmesine dokun.</li>
-      <li><strong>Hesabımı sil</strong>, ardından <strong>Evet, kalıcı olarak sil</strong> düğmesine dokun.</li>
-      <li>Onaylamak için Google hesabını bir kez daha seç.</li>
+      <li>Ana ekranda sağ üstteki ayarlar (dişli) düğmesine dokun.</li>
+      <li>Aşağıdaki <strong>Hesabımı sil</strong>, ardından <strong>Evet, kalıcı olarak sil</strong> düğmesine dokun.</li>
+      <li>Onaylamak için Google hesabını bir kez daha seç (e-posta hesabında şifreni yaz).</li>
     </ol>
   </section>
 
@@ -61,6 +66,7 @@
       <li>Oyun ilerlemesi: açılan seviye, yıldızlar ve en iyi süreler</li>
       <li>Oynanış geçmişi: seviye, sonuç, yıldız, süre ve tarih</li>
       <li>Sıralamadaki satırın: ad, profil resmi, seviye ve yıldız sayısı</li>
+      <li>Davet kayıtları: seninki ve davetinle gelenlerinki</li>
     </ul>
     <h3>Saklama süresi</h3>
     <p>Silinen verilerin ayrıca bir kopyasını tutmayız. Verilerin Google Firebase'in canlı ve yedek sistemlerinden tamamen kaldırılması 180 güne kadar sürebilir. Firebase, güvenlik için kaydettiği IP adreslerini birkaç hafta saklar.</p>
@@ -74,13 +80,15 @@
     <h3>Leaderboard</h3>
     <p>Joining the leaderboard in <strong>Shelfy: Goods Sort Puzzle</strong> is optional. If you tap <em>Katıl</em> (Join), other players can see the name you typed (it does not have to be your real name), the built-in avatar you chose, your level and your total stars. Nothing is shared unless you join.</p>
     <p>To leave, tap <em>Sıralamadan ayrıl</em> (Leave the leaderboard) at the bottom of the ranking screen; your entry is deleted immediately. If you have uninstalled the app, email the name shown on the leaderboard to <a href="mailto:niniidestek@gmail.com?subject=Shelfy%3A%20Goods%20Sort%20Puzzle%20leaderboard">niniidestek@gmail.com</a> and we will delete the entry within 30 days.</p>
+    <h3>Friend invites</h3>
+    <p>If you install the game from Google Play through a friend's invite link, Play passes the invite ID in that link to the app. Only your random game ID, the inviter's random game ID (no names or emails) and the date are stored in the cloud. The record is used to give your friend coins, and only the two of your apps can read it.</p>
     <h3>Account deletion</h3>
     <p>If you signed in with Google, you can delete your account and its data in either of these ways. Deletion cannot be undone.</p>
     <ul>
-      <li><strong>In the app (immediate):</strong> on the home screen tap the settings (gear) button, tap <em>Kayıtlar ve hesap</em> (Saves and account), then <em>Hesabımı sil</em> (Delete my account), then <em>Evet, kalıcı olarak sil</em> (Yes, delete permanently), and choose your Google account again.</li>
+      <li><strong>In the app (immediate):</strong> on the home screen tap the settings (gear) button, then <em>Hesabımı sil</em> (Delete my account) near the bottom, then <em>Evet, kalıcı olarak sil</em> (Yes, delete for good), and choose your Google account again (or type your password for an email account).</li>
       <li><strong>By email:</strong> from the Google account you signed in with, write to <a href="mailto:niniidestek@gmail.com?subject=Shelfy%3A%20Goods%20Sort%20Puzzle%20account%20deletion">niniidestek@gmail.com</a> with the subject "Shelfy: Goods Sort Puzzle account deletion". Requests are completed within 30 days.</li>
     </ul>
-    <p><strong>Deleted:</strong> sign-in details (name, email address, profile photo link, account ID), game progress, play history and your leaderboard entry.</p>
+    <p><strong>Deleted:</strong> sign-in details (name, email address, profile photo link, account ID), game progress, play history, your leaderboard entry and invite records.</p>
     <p><strong>Retention:</strong> we keep no separate copy. Complete removal from Google Firebase live and backup systems can take up to 180 days; IP addresses logged by Firebase for security are kept for a few weeks. Uninstalling the app does not delete your account.</p>
   </section>
 </main>
